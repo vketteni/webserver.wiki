@@ -15,8 +15,8 @@ Use environment variables for that file! :)
 3. Open .zshrc in your favorite editor 
 4. Add the following line (modify the path according to your preferences):
 export MY_WEBCONFIG="/home/ohoro/webserver/conf/index_test.conf"
-Restart Terminal (close and reopen)
-Run the webserver with:
+5. Restart Terminal (close and reopen)
+6. Run the webserver with:
 
 
     ./webserv $MY_WEBCONFIG
