@@ -19,7 +19,7 @@ Use environment variables for that file! :)
 7. Run the webserver with:
 
 
-    ./webserv $MY_WEBCONFIG
+`    ./webserv $MY_WEBCONFIG`
 
     Have fun! 🙂
 
