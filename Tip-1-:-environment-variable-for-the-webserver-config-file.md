@@ -13,9 +13,10 @@ Use environment variables for that file! :)
    ls -a -l
    There should be a file called .zshrc. If not, just create it. 
 3. Open .zshrc in your favorite editor 
-4. Add the following line (modify the path according to your preferences):\nexport MY_WEBCONFIG="/home/ohoro/webserver/conf/index_test.conf"
-5. Restart Terminal (close and reopen)
-6. Run the webserver with:
+4. Add the following line (modify the path according to your preferences):
+5. export MY_WEBCONFIG="/home/ohoro/webserver/conf/index_test.conf"
+6. Restart Terminal (close and reopen)
+7. Run the webserver with:
 
 
     ./webserv $MY_WEBCONFIG
