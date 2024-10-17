@@ -1,3 +1,20 @@
+### Problem:
+Everybody stores their Webserver Config File in a different place, so each team member changes it every time after pulling.
+
+### Solution:
+Use environment variables for that file! :)
+
+
+#### Steps:
+
+1. **Open Terminal**
+2. Run the following command:
+   ```bash
+   ls -a -l
+
+
+
+
 Problem: Everybody stores their Webserver Config File in a different place. So each Team member changes it everytime after pulling.
 Solution: using environment variables for that file :)
 
