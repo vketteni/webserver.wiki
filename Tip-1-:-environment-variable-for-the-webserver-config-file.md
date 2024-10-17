@@ -12,18 +12,22 @@ Use environment variables for that file! :)
    ```bash
    ls -a -l
 
+There should be a file called .zshrc. If not, just create it. 
+3. Open .zshrc in your favorite editor 
+4. Add the following line (modify the path according to your preferences):
+export MY_WEBCONFIG="/home/ohoro/webserver/conf/index_test.conf"
+Restart Terminal (close and reopen)
+Run the webserver with:
+
+bash
+
+    ./webserv $MY_WEBCONFIG
+
+    Have fun! 🙂
+
+python
 
 
+This format is optimized for readability in GitHub Markdown.
 
-Problem: Everybody stores their Webserver Config File in a different place. So each Team member changes it everytime after pulling.
-Solution: using environment variables for that file :)
-
-Step 1 -> open Terminal
-Step 2 -> ls -a -l  _there should be file called .zshrc if not, just create it_
-Step 3 -> open .zshrc in your favorite editor
-Step 4 -> put the following line inside (depending on your preferences)
-          export MY_WEBCONFIG="/home/ohoro/webserver/conf/index_test.conf"
-Step 4 -> restart Terminal (close, open)
-Step 5 -> ./webserv $MY_CONFIG
-Step 6 -> have fun :)
 
