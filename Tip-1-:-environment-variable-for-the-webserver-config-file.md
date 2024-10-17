@@ -25,9 +25,5 @@ bash
 
     Have fun! 🙂
 
-python
-
-
-This format is optimized for readability in GitHub Markdown.
 
 
